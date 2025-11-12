@@ -14,16 +14,20 @@
 
     <header>
 
-        <div class="d-flex" id="wrapper">
-            <!-- Page content wrapper-->
-            <div id="page-content-wrapper">
-                <!-- Page content-->
-                <div class="container-fluid">
-                    <h1 class="mt-4">Registro al Club de Aventureros Digitales</h1>
-                    <p>Diviertete explorando junto a nuestro club todo este mundo digital.</p>
+        <section>
+
+            <div class="d-flex" id="wrapper">
+                <!-- Page content wrapper-->
+                <div id="page-content-wrapper">
+                    <!-- Page content-->
+                    <div class="container-fluid">
+                        <h1 class="mt-4">Registro al Club de Aventureros Digitales</h1>
+                        <p>Diviertete explorando junto a nuestro club todo este mundo digital.</p>
+                    </div>
                 </div>
             </div>
-        </div>
+
+        </section>
 
     </header>
 
@@ -52,27 +56,31 @@
 
             <div class="col-md-6">
                 <label for="nombre" class="form-label">Nombre Completo</label>
-                <input type="text" class="form-control" id="nombre" pattern="[A-Z a-z ÁÉÍÓÚáéíóúÑñ]+" placeholder="Angel Sabando" title="Solo letras y espacios" required
-                    value="Angel Sabando">
+                <input type="text" class="form-control" id="nombre" pattern="[A-Z a-z ÁÉÍÓÚáéíóúÑñ]+"
+                    placeholder="Angel Sabando" title="Solo letras y espacios" required value="Angel Sabando">
             </div>
 
             <div class="col-md-6">
                 <label for="inputEmail4" class="form-label">Correo Electronico</label>
-                <input type="email" class="form-control" id="inputEmail4" placeholder="asd@gamil.com" title="Ej. asd@gmail.com" required value="asd@gmail.com">
+                <input type="email" class="form-control" id="inputEmail4" placeholder="asd@gamil.com"
+                    title="Ej. asd@gmail.com" required value="asd@gmail.com">
             </div>
             <div class="col-md-6">
                 <label for="inputPassword4" class="form-label">Contraseña </label>
                 <input type="password" class="form-control" id="inputPassword4"
-                    pattern="(?=.*[A-Z])(?=.*[az])(?=.*\d)(?=.*[@$!%*?&]).{8,}" minlength="8" placeholder="*******" title="Al menos una mayúscula, una minúscula, un número y un símbolo" required value="Aa1!asda">
+                    pattern="(?=.*[A-Z])(?=.*[az])(?=.*\d)(?=.*[@$!%*?&]).{8,}" minlength="8" placeholder="*******"
+                    title="Al menos una mayúscula, una minúscula, un número y un símbolo" required value="Aa1!asda">
             </div>
             <div class="col-md-6">
                 <label for="inputPassword4" class="form-label">Confirmar Contraseña</label>
                 <input type="password" class="form-control" id="inputPassword4"
-                    pattern="(?=.*[A-Z])(?=.*[az])(?=.*\d)(?=.*[@$!%*?&]).{8,}" minlength="8" placeholder="*******" title="Al menos una mayúscula, una minúscula, un número y un símbolo" required value="Aa1!asda">
+                    pattern="(?=.*[A-Z])(?=.*[az])(?=.*\d)(?=.*[@$!%*?&]).{8,}" minlength="8" placeholder="*******"
+                    title="Al menos una mayúscula, una minúscula, un número y un símbolo" required value="Aa1!asda">
             </div>
             <div class="col-12">
                 <label for="edad" class="form-label">Edad</label>
-                <input type="number" class="form-control" id="edad" min="10" max="100" placeholder="20" title="Debe estar en un rango de entre 10 y 100" required value="20">
+                <input type="number" class="form-control" id="edad" min="10" max="100" placeholder="20"
+                    title="Debe estar en un rango de entre 10 y 100" required value="20">
             </div>
             <div class="col-md-4">
                 <label for="inputState" class="form-label">Pais</label>
@@ -93,7 +101,8 @@
             </div>
             <div class="col-12">
                 <div class="form-check">
-                    <input class="form-check-input" type="checkbox" id="gridCheck" title="Acepte los terminos y condiciones de uso" required checked>
+                    <input class="form-check-input" type="checkbox" id="gridCheck"
+                        title="Acepte los terminos y condiciones de uso" required checked>
                     <label class="form-check-label" for="gridCheck">
                         Acceptar Terminos y condiciones
                     </label>
@@ -111,31 +120,33 @@
 
     <fieldset>
         <legend>Beneficios</legend>
-    <aside>
+        <aside>
 
-        <br>
-        <h1>Beneficios de pertencer al club</h1>
-        <ol>
-            <li>
-                Vivir Expreiencias Increibles
-            </li>
-            <li>
-                Vivir Expreiencias Inolvidables
-            </li>
-            <li>
-                Vivir Expreiencias Fantastiscas
-            </li>
-        </ol>
+            <br>
+            <h1>Beneficios de pertencer al club</h1>
+            <ol>
+                <li>
+                    Vivir Expreiencias Increibles
+                </li>
+                <li>
+                    Vivir Expreiencias Inolvidables
+                </li>
+                <li>
+                    Vivir Expreiencias Fantastiscas
+                </li>
+            </ol>
 
-        <figure>
-            <img src="./public/img/aventurero.jpg" alt="aventurero" width="150">
-        </figure>
+            <figure>
+                <img src="./public/img/aventurero.jpg" alt="aventurero" width="150">
+            </figure>
 
-    </aside>
+        </aside>
     </fieldset>
 
     <footer class="py-5 bg-dark">
-        <div class="container"><p class="m-0 text-center text-white">Derechos Reservados &copy; Angel Sabando 2025</p></div>
+        <div class="container">
+            <p class="m-0 text-center text-white">Derechos Reservados &copy; Angel Sabando 2025</p>
+        </div>
     </footer>
 
 
