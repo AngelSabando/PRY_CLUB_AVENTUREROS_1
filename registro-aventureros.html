@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro al Club de Aventureros</title>
+
+    <link href="./public/vendor/bootstrap/bootstrap-5/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="./public/css/styles.css">
+</head>
+
+<body>
+
+    <header>
+
+        <div class="d-flex" id="wrapper">
+            <!-- Page content wrapper-->
+            <div id="page-content-wrapper">
+                <!-- Page content-->
+                <div class="container-fluid">
+                    <h1 class="mt-4">Registro al Club de Aventureros Digitales</h1>
+                    <p>Diviertete explorando junto a nuestro club todo este mundo digital.</p>
+                </div>
+            </div>
+        </div>
+
+    </header>
+
+    <nav>
+        <!-- Top navigation-->
+        <nav class="navbar navbar-expand-lg navbar-light bg-light border-bottom">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation"><span
+                        class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mt-2 mt-lg-0">
+                        <li class="nav-item active"><a class="nav-link" href="#!">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#!">Actividades</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#!">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </nav>
+
+    <main>
+
+        <form class="row g-3">
+
+            <div class="col-md-6">
+                <label for="nombre" class="form-label">Nombre Completo</label>
+                <input type="text" class="form-control" id="nombre" pattern="[A-Z a-z ÁÉÍÓÚáéíóúÑñ]+" placeholder="Angel Sabando" title="Solo letras y espacios" required
+                    value="Angel Sabando">
+            </div>
+
+            <div class="col-md-6">
+                <label for="inputEmail4" class="form-label">Correo Electronico</label>
+                <input type="email" class="form-control" id="inputEmail4" placeholder="asd@gamil.com" title="Ej. asd@gmail.com" required value="asd@gmail.com">
+            </div>
+            <div class="col-md-6">
+                <label for="inputPassword4" class="form-label">Contraseña </label>
+                <input type="password" class="form-control" id="inputPassword4"
+                    pattern="(?=.*[A-Z])(?=.*[az])(?=.*\d)(?=.*[@$!%*?&]).{8,}" minlength="8" placeholder="*******" title="Al menos una mayúscula, una minúscula, un número y un símbolo" required value="Aa1!asda">
+            </div>
+            <div class="col-md-6">
+                <label for="inputPassword4" class="form-label">Confirmar Contraseña</label>
+                <input type="password" class="form-control" id="inputPassword4"
+                    pattern="(?=.*[A-Z])(?=.*[az])(?=.*\d)(?=.*[@$!%*?&]).{8,}" minlength="8" placeholder="*******" title="Al menos una mayúscula, una minúscula, un número y un símbolo" required value="Aa1!asda">
+            </div>
+            <div class="col-12">
+                <label for="edad" class="form-label">Edad</label>
+                <input type="number" class="form-control" id="edad" min="10" max="100" placeholder="20" title="Debe estar en un rango de entre 10 y 100" required value="20">
+            </div>
+            <div class="col-md-4">
+                <label for="inputState" class="form-label">Pais</label>
+                <select id="inputState" class="form-select" title="Seleccione el pais en donde recide" required>
+                    <option>Seleccione...</option>
+                    <option selected>Ecuador</option>
+                    <option>Peru</option>
+                    <option>Colombia</option>
+                </select>
+            </div>
+            <div class="col-md-2">
+                <label for="genero" class="form-label">Genero</label><br>
+                <label for="m">Masculino</label>
+                <input type="radio" name="genero" id="m" title="Seleccione su tipo de genero" required checked>
+                <label for="f">Femenino</label>
+                <input type="radio" name="genero" id="f">
+
+            </div>
+            <div class="col-12">
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="gridCheck" title="Acepte los terminos y condiciones de uso" required checked>
+                    <label class="form-check-label" for="gridCheck">
+                        Acceptar Terminos y condiciones
+                    </label>
+                </div>
+            </div>
+            <div class="col-12">
+                <button type="submit" class="btn btn-primary">Registrarse</button>
+            </div>
+            <div class="col-12">
+                <button type="reset" class="btn btn-primary">Reestablecer</button>
+            </div>
+        </form>
+
+    </main>
+
+    <fieldset>
+        <legend>Beneficios</legend>
+    <aside>
+
+        <br>
+        <h1>Beneficios de pertencer al club</h1>
+        <ol>
+            <li>
+                Vivir Expreiencias Increibles
+            </li>
+            <li>
+                Vivir Expreiencias Inolvidables
+            </li>
+            <li>
+                Vivir Expreiencias Fantastiscas
+            </li>
+        </ol>
+
+        <figure>
+            <img src="./public/img/aventurero.jpg" alt="aventurero" width="150">
+        </figure>
+
+    </aside>
+    </fieldset>
+
+    <footer class="py-5 bg-dark">
+        <div class="container"><p class="m-0 text-center text-white">Derechos Reservados &copy; Angel Sabando 2025</p></div>
+    </footer>
+
+
+</body>
+
+</html>
